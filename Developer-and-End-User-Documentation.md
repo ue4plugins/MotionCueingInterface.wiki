@@ -17,3 +17,26 @@ Right now, the c++ code is packaged in a plugin called Motion Cueing Interface. 
   * MotionHost: A class that interface with the manufacturer API 
 * TheApi: A module where the manufacturer put its source code and library (.lib/.dll)
 
+
+
+# Interface Control Document
+
+Here are few details about the interface for end users and for developers.
+
+Motion Probe
+The Motion Probe is an actor component that can be added to a Blueprint, a logical graph, in the Unreal Editor. This is where the end user interface with the controller.
+
+
+Exposed Parameters
+
+
+
+
+Vehicle Type: 		The controller needs to know which vehicle type it is simulating
+Interpolation Type:	How we interpolate our motion data before sending it to the controller
+Vibration Input: 	A user defined input to calculate vibration intensity
+Output Frequency: 	Frequency in which we send data to the controller (Hz)
+Controller IP: 		IP address to connect to the controller
+Controller Port:	Port number to send data
+Host Port (receive): 	Port number to receive data
+Use Debug Mode: 	Print out useful info on screen
