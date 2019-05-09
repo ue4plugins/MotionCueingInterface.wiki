@@ -10,11 +10,11 @@ The idea is to collect the necessary data from a virtual moving object in Unreal
 
 Right now, the c++ code is packaged in a plugin called Motion Cueing Interface. It’s structure is meant to support external APIs along with Unreal’s layer. It is composed of 2 modules:
 
-* MotionCueingInterface: The plugin itself containing:
+* **MotionCueingInterface**: The plugin itself containing:
   * **MotionProbe**: An actor component that appears under the MotionSystem category
   * **MotionData**: A generic data structure that store kinematic movements and rotations 
   * **MotionHost**: A class that interface with the manufacturer API 
-* TheApi: A module where the manufacturer put its source code and library (.lib/.dll)
+* **TheApi**: A module where the manufacturer put its source code and library (.lib/.dll)
 
 
 ## Motion Probe
@@ -35,7 +35,7 @@ The Motion Probe is an actor component that can be added to a Blueprint, a logic
 * **Use Debug Mode**: 	Print out useful info on screen
 
 
-### Motion Data
+## Motion Data
 This is a generic data structure that contains:
 Kinematic displacement, velocity and acceleration per axis
 Rotational displacement, velocity and acceleration 
@@ -48,7 +48,7 @@ X axis is the forward direction
 Y axis is the side vector (left hand)
 Z axis is the up vector
 
-### Motion Host
+## Motion Host
 This is a generic c++ base class that can be derived from to interface between Unreal and your API. You will want to derive from this class and implement: 	
 
 	// Init API
@@ -72,7 +72,7 @@ This is a generic c++ base class that can be derived from to interface between U
 	// Sequence of command to control state machine
 	virtual void SetStateFlow()
 
-### Future Work
+## Future Work
 * Implement other interpolation types (ease in, ease out)
 * Implement other types of vehicle reference frame “Handiness”
 * Implement custom recipe to output vibration data [0,1] based on a user input
