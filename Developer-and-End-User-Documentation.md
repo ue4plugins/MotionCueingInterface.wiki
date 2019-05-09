@@ -27,9 +27,8 @@ Motion Probe
 The Motion Probe is an actor component that can be added to a Blueprint, a logical graph, in the Unreal Editor. This is where the end user interface with the controller.
 
 
-Exposed Parameters
-
-
+### Exposed Parameters
+![image12](https://user-images.githubusercontent.com/50416206/57484274-97343800-7276-11e9-80a9-0072082444b4.png)
 
 
 Vehicle Type: 		The controller needs to know which vehicle type it is simulating
