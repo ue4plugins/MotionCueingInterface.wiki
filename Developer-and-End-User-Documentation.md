@@ -2,7 +2,6 @@
 ![image1](https://user-images.githubusercontent.com/50416206/57483908-c26a5780-7275-11e9-8b2f-b35bc9d7451f.png)
 
 
-
 The **Motion Cueing Interface plugin** is a c++ code sample to help motion system manufacturers with the creation of a plugin that will interface with motion platforms. 
 
 In the realm of motion systems, Unreal is the **Host**, providing data to the **Controller**, a motion platform. The controller needs to get data at high frequency for quality purposes (100-1000Hz). Unfortunately, the usual Unreal project will run at a lower frequency, usually between 30-60 Hz.
@@ -31,11 +30,11 @@ The Motion Probe is an actor component that can be added to a Blueprint, a logic
 ![image12](https://user-images.githubusercontent.com/50416206/57484274-97343800-7276-11e9-80a9-0072082444b4.png)
 
 
-Vehicle Type: 		The controller needs to know which vehicle type it is simulating
-Interpolation Type:	How we interpolate our motion data before sending it to the controller
-Vibration Input: 	A user defined input to calculate vibration intensity
-Output Frequency: 	Frequency in which we send data to the controller (Hz)
-Controller IP: 		IP address to connect to the controller
-Controller Port:	Port number to send data
-Host Port (receive): 	Port number to receive data
-Use Debug Mode: 	Print out useful info on screen
+* **Vehicle Type**: 		The controller needs to know which vehicle type it is simulating
+* **Interpolation Type**:	How we interpolate our motion data before sending it to the controller
+* **Vibration Input**: 	A user defined input to calculate vibration intensity
+* **Output Frequency**: 	Frequency in which we send data to the controller (Hz)
+* **Controller IP**: 		IP address to connect to the controller
+* **Controller Port**:	Port number to send data
+* **Host Port (receive)**: 	Port number to receive data
+* **Use Debug Mode**: 	Print out useful info on screen
