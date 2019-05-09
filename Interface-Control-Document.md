@@ -44,9 +44,9 @@ Motion State command
 Counter
 
 This data is in “Vehicle Space” at the root position of the object, where:
-X axis is the forward direction
-Y axis is the side vector (left hand)
-Z axis is the up vector
+* X axis is the forward direction
+* Y axis is the side vector (left hand)
+* Z axis is the up vector
 
 ## Motion Host
 This is a generic c++ base class that can be derived from to interface between Unreal and your API. You will want to derive from this class and implement: 	
