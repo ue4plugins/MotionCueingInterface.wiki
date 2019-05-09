@@ -76,4 +76,3 @@ This is a generic c++ base class that can be derived from to interface between U
 * Implement other interpolation types (ease in, ease out)
 * Implement other types of vehicle reference frame “Handiness”
 * Implement custom recipe to output vibration data [0,1] based on a user input
-* Work on the quality of data sent, reducing spikes (average over few frames?)
