@@ -23,7 +23,7 @@ Right now, the c++ code is packaged in a plugin called Motion Cueing Interface. 
 
 Here are few details about the interface for end users and for developers.
 
-Motion Probe
+## Motion Probe
 The Motion Probe is an actor component that can be added to a Blueprint, a logical graph, in the Unreal Editor. This is where the end user interface with the controller.
 
 
