@@ -11,16 +11,11 @@ The idea is to collect the necessary data from a virtual moving object in Unreal
 Right now, the c++ code is packaged in a plugin called Motion Cueing Interface. It’s structure is meant to support external APIs along with Unreal’s layer. It is composed of 2 modules:
 
 * MotionCueingInterface: The plugin itself containing:
-  * MotionProbe: An actor component that appears under the MotionSystem category
-  * MotionData: A generic data structure that store kinematic movements and rotations 
-  * MotionHost: A class that interface with the manufacturer API 
+  * **MotionProbe**: An actor component that appears under the MotionSystem category
+  * **MotionData**: A generic data structure that store kinematic movements and rotations 
+  * **MotionHost**: A class that interface with the manufacturer API 
 * TheApi: A module where the manufacturer put its source code and library (.lib/.dll)
 
-
-
-# Interface Control Document
-
-Here are few details about the interface for end users and for developers.
 
 ## Motion Probe
 The Motion Probe is an actor component that can be added to a Blueprint, a logical graph, in the Unreal Editor. This is where the end user interface with the controller.
