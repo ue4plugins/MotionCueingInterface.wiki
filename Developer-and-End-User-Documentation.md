@@ -38,3 +38,47 @@ The Motion Probe is an actor component that can be added to a Blueprint, a logic
 * **Controller Port**:	Port number to send data
 * **Host Port (receive)**: 	Port number to receive data
 * **Use Debug Mode**: 	Print out useful info on screen
+
+
+### Motion Data
+This is a generic data structure that contains:
+Kinematic displacement, velocity and acceleration per axis
+Rotational displacement, velocity and acceleration 
+Vehicle direction, velocity and acceleration
+Motion State command
+Counter
+
+This data is in “Vehicle Space” at the root position of the object, where:
+X axis is the forward direction
+Y axis is the side vector (left hand)
+Z axis is the up vector
+
+### Motion Host
+This is a generic c++ base class that can be derived from to interface between Unreal and your API. You will want to derive from this class and implement: 	
+
+	// Init API
+	virtual void Initialize()
+
+	// Clean up
+	virtual void Cleanup()
+
+	// Remap data from Unreal to your API
+	virtual void MapData(FMotionData& Data)
+
+	// Connect to the controller
+	virtual void ConnectToController(FString ControllerIP, int ControllerPort, int HostRcvPort)
+
+	// Send data to the controller
+	virtual void SendDataToController(FMotionData& Data)
+
+	// Receive data from the controller 
+	virtual void ReceiveDataFromController()
+
+	// Sequence of command to control state machine
+	virtual void SetStateFlow()
+
+### Future Work
+* Implement other interpolation types (ease in, ease out)
+* Implement other types of vehicle reference frame “Handiness”
+* Implement custom recipe to output vibration data [0,1] based on a user input
+* Work on the quality of data sent, reducing spikes (average over few frames?)
