@@ -17,9 +17,7 @@ The end user will download the plugin from the Marketplace, from the Unreal Game
 
 4- Set the Motion Probe parameters
 
-
-
-
+![image12](https://user-images.githubusercontent.com/50416206/57484274-97343800-7276-11e9-80a9-0072082444b4.png)
 
 Done. Hit Play !
 
