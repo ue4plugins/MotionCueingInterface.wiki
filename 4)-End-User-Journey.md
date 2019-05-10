@@ -2,8 +2,11 @@ The end user will download the plugin from the Marketplace, from the Unreal Game
 
 1- Open Unreal project and load the plugin
 
+![image1](https://user-images.githubusercontent.com/50416206/57483908-c26a5780-7275-11e9-8b2f-b35bc9d7451f.png)
 
 2- In a vehicle Blueprint, add a Motion Probe component
+
+![image3](https://user-images.githubusercontent.com/50416206/57534386-ea0cfe80-730d-11e9-9df8-1181fca9ee84.png)
 
 
 3- In a vehicle Blueprint, specify to the Motion Probe which object moves (any mesh component)
