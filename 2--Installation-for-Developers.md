@@ -29,3 +29,5 @@ To test the MotionCueingInterface plugin, we will use a free demo project called
 
 
 The project should now open. The plugin will be already loaded and wont do much since its lacking the manufacturer API. Now what you want to do is find the vehicle and add the Motion Probe component to it. At this point you are the end user. Follow the end user journey, using the vehicle blueprint VH_Buggy. 
+
+![image13](https://user-images.githubusercontent.com/50416206/57534633-7b7c7080-730e-11e9-8510-2791fe1fd8d9.png)
